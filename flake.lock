@@ -202,11 +202,11 @@
         "simple-nixos-mailserver": "simple-nixos-mailserver"
       },
       "locked": {
-        "lastModified": 1795112416,
-        "narHash": "sha256-tr12NwpIgANoKJ0Ul3ETIvABD3tih523S2A5Nbn7m10=",
+        "lastModified": 1795562729,
+        "narHash": "sha256-FI7hXNd21V506E8Hy2NfIJZij3UnQGao3BWTCPYyFMM=",
         "owner": "selimbucher",
         "repo": "mailserver",
-        "rev": "265868f467b9244741afa033bc0ac97898981eaf",
+        "rev": "dc17142e45ea4b51c954589ecbc5fc3ad282094d",
         "type": "github"
       },
       "original": {
