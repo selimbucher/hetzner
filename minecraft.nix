@@ -19,7 +19,7 @@ in
 
     servers.paper = {
       enable = true;
-      package = pkgs.minecraftServers."paper-26_3-build_41";
+      package = pkgs.minecraftServers."paper-26_4-build_64";
       jvmOpts = "-Xms512M -Xmx2G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200";
 
       serverProperties = {
